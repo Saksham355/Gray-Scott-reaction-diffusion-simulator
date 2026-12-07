@@ -1,0 +1,11 @@
+Backend: gpu
+Device: Apple M4 Max
+Preset: waves (feed=0.014, kill=0.054)
+Image: 1024 x 1024
+Steps: 1200
+Seed: 47, patches: 28
+Simulation seconds: 0.243
+Cell updates: 1258291200
+Final mean V: 0.003
+Final active fraction: 0.010
+Artifacts prefix: artifacts/demo/waves

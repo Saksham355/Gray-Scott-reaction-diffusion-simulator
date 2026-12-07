@@ -1,0 +1,11 @@
+Backend: cpu
+Device: CPU reference
+Preset: stripes (feed=0.022, kill=0.051)
+Image: 1024 x 1024
+Steps: 1200
+Seed: 31, patches: 28
+Simulation seconds: 3.009
+Cell updates: 1258291200
+Final mean V: 0.015
+Final active fraction: 0.063
+Artifacts prefix: artifacts/benchmark/cpu
